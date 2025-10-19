@@ -1,0 +1,76 @@
+# ----------------------------
+# Maven / Gradle build files
+# ----------------------------
+/target/
+/build/
+
+# ----------------------------
+# IDE specific files
+# ----------------------------
+# IntelliJ IDEA
+/.idea/
+/*.iml
+/out/
+/*.iws
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# VS Code
+.vscode/
+
+# ----------------------------
+# OS generated files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Logs
+# ----------------------------
+/logs/
+*.log
+
+# ----------------------------
+# Spring Boot
+# ----------------------------
+# Executable JAR / WAR
+*.jar
+*.war
+*.ear
+
+# Spring Boot DevTools
+spring-boot-devtools.properties
+
+# ----------------------------
+# Database / H2 / local data
+# ----------------------------
+# H2 database files
+*.mv.db
+*.trace.db
+# Other local databases (if any)
+*.db
+
+# ----------------------------
+# Test / coverage
+# ----------------------------
+/target/test-classes/
+/target/surefire-reports/
+/target/jacoco.exec
+
+# ----------------------------
+# Docker
+# ----------------------------
+# Ignore local Docker volumes, temporary files
+docker-compose.override.yml
+*.env
+*.tmp
+
+# ----------------------------
+# Others
+# ----------------------------
+# Temporary files
+*.tmp
+*.swp
